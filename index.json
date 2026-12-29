@@ -1,0 +1,31 @@
+{
+  "repository": "paperstocksss/note-cardiology-stock",
+  "updated_at_jst": "2026-12-29T20:35:00+09:00",
+  "latest_stock_id": "2026-12-29_jama_decaf_coffee_afib",
+  "items": [
+    {
+      "stock_id": "2026-12-29_jama_decaf_coffee_afib",
+      "created_date_jst": "2026-12-29",
+      "topic_category": "心房細動×コーヒー",
+      "title_recommended": "「不整脈があるならコーヒーは禁止」はもう古い？世界最高峰『JAMA』が発表した“衝撃の39%減”を循環器内科医が解説",
+      "hashtags": [
+        "#循環器内科",
+        "#不整脈",
+        "#心房細動",
+        "#コーヒー",
+        "#論文解説",
+        "#医学",
+        "#健康",
+        "#カフェイン"
+      ],
+      "journal": "JAMA",
+      "paper_title": "Caffeinated Coffee Consumption or Abstinence to Reduce Atrial Fibrillation: The DECAF Randomized Clinical Trial",
+      "doi": "10.1001/jama.2025.21056",
+      "pmcid": "PMC12598581",
+      "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12598581/",
+      "meta_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-29_jama_decaf_coffee_afib/meta.json",
+      "article_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-29_jama_decaf_coffee_afib/article.md",
+      "eyecatch_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-29_jama_decaf_coffee_afib/eyecatch.jpg"
+    }
+  ]
+}
