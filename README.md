@@ -17,5 +17,6 @@
 
 | 日付 (JST) | テーマ | 掲載誌 | 論文・タイトル | 素材フォルダ |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | 食事・減塩（代替塩）×脳卒中再発・死亡予防 | JAMA Cardiology | SSaSS試験（1.5万人RCT）：代替塩で脳卒中再発14%減・脳出血30%減・全死亡12%減 | [stock/2026-12-30_jamacardio_salt_substitute_stroke](./stock/2026-12-30_jamacardio_salt_substitute_stroke) |
 | 2026-12-30 | 運動習慣×高血圧・糖尿病・循環器予防 | Circulation | 週末まとめ運動（約9万人解析）：264疾患リスク低下＆毎日運動と差なし | [stock/2026-12-30_circulation_weekend_warrior_cvd](./stock/2026-12-30_circulation_weekend_warrior_cvd) |
 | 2026-12-29 | 心房細動×コーヒー | JAMA | DECAF試験：「不整脈があるならコーヒーは禁止」はもう古い？ | [stock/2026-12-29_jama_decaf_coffee_afib](./stock/2026-12-29_jama_decaf_coffee_afib) |

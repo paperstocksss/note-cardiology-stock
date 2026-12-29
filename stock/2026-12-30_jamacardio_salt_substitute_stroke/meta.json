@@ -1,0 +1,37 @@
+{
+  "stock_id": "2026-12-30_jamacardio_salt_substitute_stroke",
+  "created_date_jst": "2026-12-30",
+  "topic_category": "食事・減塩（代替塩）×脳卒中再発・死亡予防",
+  "title_recommended": "「薄味はつらくて続かない」を覆す『JAMA Cardiology』1.5万人RCT。家庭の塩を変えるだけで脳出血30%減・全死亡12%減を循環器内科医が解説",
+  "title_alternatives": [
+    "【循環器内科医が解説】減塩は根性論でなくていい？「カリウム配合の代替塩」で脳卒中再発14%減を示したSSaSS試験（無料論文）",
+    "塩を“やめる”のではなく“置き換える”だけ。世界トップ誌『JAMA Cardiology』が示した代替塩の驚くべき効果と絶対に使うべきでない人の条件"
+  ],
+  "hashtags": [
+    "#循環器内科",
+    "#高血圧",
+    "#減塩",
+    "#脳卒中予防",
+    "#代替塩",
+    "#論文解説",
+    "#健康",
+    "#食事改善"
+  ],
+  "x_post": "外来で毎日聞く本音\n「減塩が大事なのは分かるけど、薄味はつらくて続かない…」\n\n『JAMA Cardiology』の15,249人・5年間追跡RCT（SSaSS試験）が現実的な答えを示しています。\n\n・家庭の普通の塩 → 代替塩（NaCl 75%＋KCl 25%）に変更\n・脳卒中再発 14%減（特に脳出血は30%減！）\n・全死亡 12%減・脳卒中死 21%減\n\nただし腎臓病や特定のお薬を飲んでいる方は自己判断NGなど重要な注意点も4つあります。無料原文リンク付きで解説しました🧂🫀\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "paper": {
+    "trial_name": "SSaSS (Stroke Subgroup Analysis)",
+    "title": "Salt Substitution and Recurrent Stroke and Death: A Randomized Clinical Trial",
+    "journal": "JAMA Cardiology",
+    "published_online": "2025-02-05",
+    "issue_date": "2025-04",
+    "citation": "JAMA Cardiol. 2025;10(4):343-350",
+    "doi": "10.1001/jamacardio.2024.5417",
+    "pmcid": "PMC11800127",
+    "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11800127/"
+  },
+  "raw_urls": {
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/eyecatch.jpg"
+  }
+}

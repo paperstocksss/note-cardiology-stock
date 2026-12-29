@@ -1,8 +1,32 @@
 {
   "repository": "paperstocksss/note-cardiology-stock",
-  "updated_at_jst": "2026-12-30T04:41:00+09:00",
-  "latest_stock_id": "2026-12-30_circulation_weekend_warrior_cvd",
+  "updated_at_jst": "2026-12-30T07:02:00+09:00",
+  "latest_stock_id": "2026-12-30_jamacardio_salt_substitute_stroke",
   "items": [
+    {
+      "stock_id": "2026-12-30_jamacardio_salt_substitute_stroke",
+      "created_date_jst": "2026-12-30",
+      "topic_category": "食事・減塩（代替塩）×脳卒中再発・死亡予防",
+      "title_recommended": "「薄味はつらくて続かない」を覆す『JAMA Cardiology』1.5万人RCT。家庭の塩を変えるだけで脳出血30%減・全死亡12%減を循環器内科医が解説",
+      "hashtags": [
+        "#循環器内科",
+        "#高血圧",
+        "#減塩",
+        "#脳卒中予防",
+        "#代替塩",
+        "#論文解説",
+        "#健康",
+        "#食事改善"
+      ],
+      "journal": "JAMA Cardiology",
+      "paper_title": "Salt Substitution and Recurrent Stroke and Death: A Randomized Clinical Trial",
+      "doi": "10.1001/jamacardio.2024.5417",
+      "pmcid": "PMC11800127",
+      "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11800127/",
+      "meta_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/meta.json",
+      "article_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/article.md",
+      "eyecatch_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_jamacardio_salt_substitute_stroke/eyecatch.jpg"
+    },
     {
       "stock_id": "2026-12-30_circulation_weekend_warrior_cvd",
       "created_date_jst": "2026-12-30",
