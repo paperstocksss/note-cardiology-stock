@@ -1,0 +1,37 @@
+{
+  "stock_id": "2026-12-30_circulation_weekend_warrior_cvd",
+  "created_date_jst": "2026-12-30",
+  "topic_category": "運動習慣×高血圧・糖尿病・循環器予防",
+  "title_recommended": "「平日は忙しくて運動できない」を救う衝撃データ。土日まとめ運動で264の病気リスク低下を示した『Circulation』9万人研究を循環器内科医が解説",
+  "title_alternatives": [
+    "【循環器内科医が解説】週末まとめ運動 vs 毎日コツコツ、心臓にいいのはどっち？世界最高峰『Circulation』約9万人研究の意外な結論",
+    "高血圧23%減・糖尿病43%減！「毎日運動できないから諦めた」人へ贈る“週末戦士”の最新エビデンス（Circulation無料論文）"
+  ],
+  "hashtags": [
+    "#循環器内科",
+    "#高血圧",
+    "#運動習慣",
+    "#週末戦士",
+    "#論文解説",
+    "#健康",
+    "#予防医学",
+    "#糖尿病予防"
+  ],
+  "x_post": "外来で働き盛りの方からよく聞かれる\n「平日は忙しくて運動ゼロ。土日にまとめて運動しても意味ないですよね？」\n\n循環器の世界最高峰『Circulation』の約9万人センサー測定研究が明確な答えを出しています。\n\n・週150分以上を1〜2日に集中（週末まとめ運動）\n・運動不足と比べ264疾患のリスク低下（高血圧23%減・糖尿病43%減・肥満45%減）\n・678疾患すべてで「毎日コツコツ」と有意差ゼロ！\n\nただしケガや強度など専門医視点の注意点も4つあります。無料原文リンク付きで解説しました👟🫀\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "paper": {
+    "trial_name": "UK Biobank Weekend Warrior PheWAS",
+    "title": "Associations of \"Weekend Warrior\" Physical Activity with Incident Disease and Cardiometabolic Health",
+    "journal": "Circulation",
+    "published_online": "2024-09-26",
+    "pmc_available_date": "2025-10-15",
+    "citation": "Circulation. 2024;150(16):1236-1247",
+    "doi": "10.1161/CIRCULATIONAHA.124.068669",
+    "pmcid": "PMC11803568",
+    "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803568/"
+  },
+  "raw_urls": {
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/eyecatch.jpg"
+  }
+}

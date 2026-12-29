@@ -1,8 +1,32 @@
 {
   "repository": "paperstocksss/note-cardiology-stock",
-  "updated_at_jst": "2026-12-29T20:35:00+09:00",
-  "latest_stock_id": "2026-12-29_jama_decaf_coffee_afib",
+  "updated_at_jst": "2026-12-30T04:41:00+09:00",
+  "latest_stock_id": "2026-12-30_circulation_weekend_warrior_cvd",
   "items": [
+    {
+      "stock_id": "2026-12-30_circulation_weekend_warrior_cvd",
+      "created_date_jst": "2026-12-30",
+      "topic_category": "運動習慣×高血圧・糖尿病・循環器予防",
+      "title_recommended": "「平日は忙しくて運動できない」を救う衝撃データ。土日まとめ運動で264の病気リスク低下を示した『Circulation』9万人研究を循環器内科医が解説",
+      "hashtags": [
+        "#循環器内科",
+        "#高血圧",
+        "#運動習慣",
+        "#週末戦士",
+        "#論文解説",
+        "#健康",
+        "#予防医学",
+        "#糖尿病予防"
+      ],
+      "journal": "Circulation",
+      "paper_title": "Associations of \"Weekend Warrior\" Physical Activity with Incident Disease and Cardiometabolic Health",
+      "doi": "10.1161/CIRCULATIONAHA.124.068669",
+      "pmcid": "PMC11803568",
+      "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803568/",
+      "meta_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/meta.json",
+      "article_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/article.md",
+      "eyecatch_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-30_circulation_weekend_warrior_cvd/eyecatch.jpg"
+    },
     {
       "stock_id": "2026-12-29_jama_decaf_coffee_afib",
       "created_date_jst": "2026-12-29",
