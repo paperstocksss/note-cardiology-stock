@@ -1,0 +1,37 @@
+{
+  "stock_id": "2026-12-31_jama_bedmed_bp_timing",
+  "created_date_jst": "2026-12-31",
+  "topic_category": "高血圧×降圧薬の服用タイミング（朝vs就寝前）",
+  "title_recommended": "血圧の薬は「朝」と「寝る前」どっちが正解？10年論争に決着をつけた『JAMA』3,357人RCT（BedMed試験）を循環器内科医が解説",
+  "title_alternatives": [
+    "【循環器内科医が解説】「血圧の薬は夜に飲むべき」は本当か？世界4大医学誌『JAMA』BedMed試験の結論と“夜NG”な例外ケース",
+    "外来でよく聞かれる「降圧薬を飲むベストな時間」への最新アンサー。4.6年追跡の『JAMA』大規模試験（無料論文）を読み解く"
+  ],
+  "hashtags": [
+    "#循環器内科",
+    "#高血圧",
+    "#降圧薬",
+    "#血圧",
+    "#服薬時間",
+    "#論文解説",
+    "#健康",
+    "#医学"
+  ],
+  "x_post": "高血圧の外来で何度も聞かれる質問\n「先生、血圧の薬は『朝』と『寝る前』どっちに飲むのが正解ですか？」\n\n世界4大医学誌『JAMA』の3,357人・4.6年追跡RCT（BedMed試験）が長年の論争に決着をつけました。\n\n・夜間血圧は寝る前の方が−7.4 mmHg低い\n・しかし死亡・脳卒中・心筋梗塞・心不全は「朝と寝る前で差なし」（aHR 0.96, P=0.70）\n・転倒・骨折・緑内障・認知機能低下も差なし\n\n結論は「飲み忘れにくい時間でOK」。ただし緑内障や利尿薬など例外も4点あります。無料原文リンク付きで解説しました☀️🌙\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "paper": {
+    "trial_name": "BedMed",
+    "title": "Antihypertensive Medication Timing and Cardiovascular Events and Death: The BedMed Randomized Clinical Trial",
+    "journal": "JAMA",
+    "published_online": "2025-05-12",
+    "issue_date": "2025-06-17",
+    "citation": "JAMA. 2025;333(23):2061-2072",
+    "doi": "10.1001/jama.2025.4390",
+    "pmcid": "PMC12070279",
+    "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070279/"
+  },
+  "raw_urls": {
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-31_jama_bedmed_bp_timing/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-31_jama_bedmed_bp_timing/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2026-12-31_jama_bedmed_bp_timing/eyecatch.jpg"
+  }
+}
