@@ -1,0 +1,37 @@
+{
+  "stock_id": "2027-01-01_ehj_zoster_vaccine_cvd",
+  "created_date_jst": "2027-01-01",
+  "topic_category": "予防循環器×帯状疱疹ワクチン",
+  "title_recommended": "「帯状疱疹ワクチン」は皮膚だけじゃなく心臓と血管も守る？127万人解析『European Heart Journal』論文を循環器内科医が解説",
+  "title_alternatives": [
+    "【循環器内科医が解説】帯状疱疹ワクチンで心血管リスク23%減・最大8年持続！？欧州心臓病学会誌（無料全文）の大規模研究を読み解く",
+    "65歳からの定期接種で話題「帯状疱疹ワクチン」、実は心筋梗塞・脳卒中・心不全のリスクも下がっていた（220万人韓国コホート研究）"
+  ],
+  "hashtags": [
+    "#循環器内科",
+    "#帯状疱疹ワクチン",
+    "#予防接種",
+    "#心筋梗塞予防",
+    "#脳卒中予防",
+    "#心不全",
+    "#論文解説",
+    "#健康"
+  ],
+  "x_post": "「先生、帯状疱疹のワクチンって皮膚の病気だけの予防ですよね？」\n\n実は今、循環器界で超注目されている話題です。\n欧州心臓病学会トップ誌『European Heart Journal』の127万人解析（最長12年追跡）で、帯状疱疹ワクチン接種群は\n\n・心血管イベント全体：23%低下（HR 0.77）\n・MACE・心不全：26%低下（HR 0.74）\n・脳卒中：24%低下（HR 0.76）\n・効果は最大8年間持続\n\nと報告されました。なぜ皮膚のウイルス予防が心臓を守るのか？日本のシングリックスとの違いや注意点も無料原文リンク付きで解説しました🩺💉\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "paper": {
+    "trial_name": "South Korean Nationwide Cohort (HIRA-NHIS-KDCA)",
+    "title": "Live zoster vaccination and cardiovascular outcomes: a nationwide, South Korean study",
+    "journal": "European Heart Journal",
+    "published_online": "2025-05-05",
+    "issue_date": "2025-08-07",
+    "citation": "Eur Heart J. 2025;46(30):2991-3002",
+    "doi": "10.1093/eurheartj/ehaf230",
+    "pmcid": null,
+    "free_full_text_url": "https://academic.oup.com/eurheartj/article/46/30/2991/8124786"
+  },
+  "raw_urls": {
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/eyecatch.jpg"
+  }
+}

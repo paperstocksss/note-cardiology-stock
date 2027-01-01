@@ -1,8 +1,32 @@
 {
   "repository": "paperstocksss/note-cardiology-stock",
-  "updated_at_jst": "2026-12-31T07:02:00+09:00",
-  "latest_stock_id": "2026-12-31_jama_bedmed_bp_timing",
+  "updated_at_jst": "2027-01-01T14:01:21+09:00",
+  "latest_stock_id": "2027-01-01_ehj_zoster_vaccine_cvd",
   "items": [
+    {
+      "stock_id": "2027-01-01_ehj_zoster_vaccine_cvd",
+      "created_date_jst": "2027-01-01",
+      "topic_category": "予防循環器×帯状疱疹ワクチン",
+      "title_recommended": "「帯状疱疹ワクチン」は皮膚だけじゃなく心臓と血管も守る？127万人解析『European Heart Journal』論文を循環器内科医が解説",
+      "hashtags": [
+        "#循環器内科",
+        "#帯状疱疹ワクチン",
+        "#予防接種",
+        "#心筋梗塞予防",
+        "#脳卒中予防",
+        "#心不全",
+        "#論文解説",
+        "#健康"
+      ],
+      "journal": "European Heart Journal",
+      "paper_title": "Live zoster vaccination and cardiovascular outcomes: a nationwide, South Korean study",
+      "doi": "10.1093/eurheartj/ehaf230",
+      "pmcid": null,
+      "free_full_text_url": "https://academic.oup.com/eurheartj/article/46/30/2991/8124786",
+      "meta_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/meta.json",
+      "article_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/article.md",
+      "eyecatch_url": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/eyecatch.jpg"
+    },
     {
       "stock_id": "2026-12-31_jama_bedmed_bp_timing",
       "created_date_jst": "2026-12-31",
