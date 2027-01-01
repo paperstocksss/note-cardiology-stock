@@ -1,37 +1,37 @@
 {
-  "stock_id": "2027-01-01_ehj_zoster_vaccine_cvd",
-  "created_date_jst": "2027-01-01",
-  "topic_category": "予防循環器×帯状疱疹ワクチン",
-  "title_recommended": "「帯状疱疹ワクチン」は皮膚だけじゃなく心臓と血管も守る？127万人解析『European Heart Journal』論文を循環器内科医が解説",
+  "stock_id": "2027-01-02_jama_hfpef_semaglutide_tirzepatide",
+  "created_date_jst": "2027-01-02",
+  "topic_category": "心不全（HFpEF）×GLP-1/GIP受容体作動薬",
+  "title_recommended": "「痩せる薬・糖尿病の薬」が心不全の入院と死亡を40%以上減らす？『JAMA』9.8万人解析（セマグルチド vs チルゼパチド）を循環器内科医が解説",
   "title_alternatives": [
-    "【循環器内科医が解説】帯状疱疹ワクチンで心血管リスク23%減・最大8年持続！？欧州心臓病学会誌（無料全文）の大規模研究を読み解く",
-    "65歳からの定期接種で話題「帯状疱疹ワクチン」、実は心筋梗塞・脳卒中・心不全のリスクも下がっていた（220万人韓国コホート研究）"
+    "【循環器内科医が解説】オゼンピック・マンジャロの有効成分が心不全（HFpEF）を守る！『JAMA』大規模リアルワールド研究と2剤の直接対決",
+    "「心臓が硬くなる心不全（HFpEF）」に新希望。セマグルチド42%減・チルゼパチド58%減、直接比較で差はあったのか？（JAMA無料全文論文）"
   ],
   "hashtags": [
     "#循環器内科",
-    "#帯状疱疹ワクチン",
-    "#予防接種",
-    "#心筋梗塞予防",
-    "#脳卒中予防",
     "#心不全",
-    "#論文解説",
-    "#健康"
+    "#HFpEF",
+    "#糖尿病",
+    "#肥満",
+    "#セマグルチド",
+    "#チルゼパチド",
+    "#論文解説"
   ],
-  "x_post": "「先生、帯状疱疹のワクチンって皮膚の病気だけの予防ですよね？」\n\n実は今、循環器界で超注目されている話題です。\n欧州心臓病学会トップ誌『European Heart Journal』の127万人解析（最長12年追跡）で、帯状疱疹ワクチン接種群は\n\n・心血管イベント全体：23%低下（HR 0.77）\n・MACE・心不全：26%低下（HR 0.74）\n・脳卒中：24%低下（HR 0.76）\n・効果は最大8年間持続\n\nと報告されました。なぜ皮膚のウイルス予防が心臓を守るのか？日本のシングリックスとの違いや注意点も無料原文リンク付きで解説しました🩺💉\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "x_post": "「糖尿病や肥満の新しい薬って、心臓にも良いんですか？」\n\nいま循環器界で最も熱いテーマです。\n世界最高峰『JAMA』の約9.8万人解析で、肥満・2型糖尿病を伴う心不全（HFpEF）に対し、心不全入院・全死亡が\n\n・セマグルチド：42%低下（HR 0.58）\n・チルゼパチド：58%低下（HR 0.42）\n・2剤の直接比較（2.8万人）：有意差なし（HR 0.86）\n\nと報告されました。なぜ体重減少だけではない保護効果が起きるのか？日本の保険適用の注意点も無料原文リンク付きで解説しました🩺🫀\n\n▼記事はこちら\n[noteのURLを貼り付け]",
   "paper": {
-    "trial_name": "South Korean Nationwide Cohort (HIRA-NHIS-KDCA)",
-    "title": "Live zoster vaccination and cardiovascular outcomes: a nationwide, South Korean study",
-    "journal": "European Heart Journal",
-    "published_online": "2025-05-05",
-    "issue_date": "2025-08-07",
-    "citation": "Eur Heart J. 2025;46(30):2991-3002",
-    "doi": "10.1093/eurheartj/ehaf230",
-    "pmcid": null,
-    "free_full_text_url": "https://academic.oup.com/eurheartj/article/46/30/2991/8124786"
+    "trial_name": "US Claims RCT-DUPLICATE Cohort (STEP-HFpEF DM & SUMMIT Emulation)",
+    "title": "Semaglutide and Tirzepatide in Patients With Heart Failure With Preserved Ejection Fraction",
+    "journal": "JAMA",
+    "published_online": "2025-08-31",
+    "issue_date": "2025-10-14",
+    "citation": "JAMA. 2025;334(14):1255-1266",
+    "doi": "10.1001/jama.2025.14092",
+    "pmcid": "PMC12400167",
+    "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400167/"
   },
   "raw_urls": {
-    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/meta.json",
-    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/article.md",
-    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-01_ehj_zoster_vaccine_cvd/eyecatch.jpg"
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/eyecatch.jpg"
   }
 }

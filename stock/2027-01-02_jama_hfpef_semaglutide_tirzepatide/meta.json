@@ -1,0 +1,37 @@
+{
+  "stock_id": "2027-01-02_jama_hfpef_semaglutide_tirzepatide",
+  "created_date_jst": "2027-01-02",
+  "topic_category": "心不全（HFpEF）×GLP-1/GIP受容体作動薬",
+  "title_recommended": "「痩せる薬・糖尿病の薬」が心不全の入院と死亡を40%以上減らす？『JAMA』9.8万人解析（セマグルチド vs チルゼパチド）を循環器内科医が解説",
+  "title_alternatives": [
+    "【循環器内科医が解説】オゼンピック・マンジャロの有効成分が心不全（HFpEF）を守る！『JAMA』大規模リアルワールド研究と2剤の直接対決",
+    "「心臓が硬くなる心不全（HFpEF）」に新希望。セマグルチド42%減・チルゼパチド58%減、直接比較で差はあったのか？（JAMA無料全文論文）"
+  ],
+  "hashtags": [
+    "#循環器内科",
+    "#心不全",
+    "#HFpEF",
+    "#糖尿病",
+    "#肥満",
+    "#セマグルチド",
+    "#チルゼパチド",
+    "#論文解説"
+  ],
+  "x_post": "「糖尿病や肥満の新しい薬って、心臓にも良いんですか？」\n\nいま循環器界で最も熱いテーマです。\n世界最高峰『JAMA』の約9.8万人解析で、肥満・2型糖尿病を伴う心不全（HFpEF）に対し、心不全入院・全死亡が\n\n・セマグルチド：42%低下（HR 0.58）\n・チルゼパチド：58%低下（HR 0.42）\n・2剤の直接比較（2.8万人）：有意差なし（HR 0.86）\n\nと報告されました。なぜ体重減少だけではない保護効果が起きるのか？日本の保険適用の注意点も無料原文リンク付きで解説しました🩺🫀\n\n▼記事はこちら\n[noteのURLを貼り付け]",
+  "paper": {
+    "trial_name": "US Claims RCT-DUPLICATE Cohort (STEP-HFpEF DM & SUMMIT Emulation)",
+    "title": "Semaglutide and Tirzepatide in Patients With Heart Failure With Preserved Ejection Fraction",
+    "journal": "JAMA",
+    "published_online": "2025-08-31",
+    "issue_date": "2025-10-14",
+    "citation": "JAMA. 2025;334(14):1255-1266",
+    "doi": "10.1001/jama.2025.14092",
+    "pmcid": "PMC12400167",
+    "free_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400167/"
+  },
+  "raw_urls": {
+    "meta_json": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/meta.json",
+    "article_md": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/article.md",
+    "eyecatch_jpg": "https://raw.githubusercontent.com/paperstocksss/note-cardiology-stock/main/stock/2027-01-02_jama_hfpef_semaglutide_tirzepatide/eyecatch.jpg"
+  }
+}
